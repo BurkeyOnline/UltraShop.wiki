@@ -13,3 +13,5 @@ Here are the commands along with what they do:
   * Adds the item in your hand to the shop named ```<shop>``` with a base price of ```<price>```.
 * ```/shop removefrom <shop>```
   * Removes the item in your hand from the shop named ```<shop>```.
+
+[Permissions](Permissions)
