@@ -1,4 +1,4 @@
 Welcome to the UltraShop wiki!
 
-* <Commands>
+* [Commands](Commands)
 * <Permissions>
